@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Scroll Animations</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="hero">
+      <div class="hero-tag">Scroll to reveal</div>
+      <h1 class="hero-title">Scroll<br /><span>Magic</span></h1>
+      <p class="hero-sub">
+        Scroll down to see elements animate into view with smooth reveal
+        effects.
+      </p>
+      <div class="scroll-hint">
+        <div class="scroll-line"></div>
+        <span>Scroll</span>
+      </div>
+    </div>
+
+    <section>
+      <div class="two-col">
+        <div>
+          <div class="section-label" data-reveal>About</div>
+          <h2 class="section-title" data-reveal data-delay="1">
+            Crafted with<br />intention
+          </h2>
+          <p class="section-text" data-reveal data-delay="2">
+            Every element reveals itself as you scroll, creating a dynamic and
+            engaging experience that draws users deeper into the content.
+          </p>
+        </div>
+        <div class="img-block" data-reveal="right">🎨</div>
+      </div>
+    </section>
+
+    <section style="padding-top: 0">
+      <div class="two-col">
+        <div class="img-block purple" data-reveal="left">✦</div>
+        <div>
+          <div class="section-label" data-reveal>Design</div>
+          <h2 class="section-title" data-reveal data-delay="1">
+            Motion tells<br />your story
+          </h2>
+          <p class="section-text" data-reveal data-delay="2">
+            Thoughtful animations guide attention, create delight, and
+            communicate hierarchy without overwhelming the user.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div style="text-align: center; margin-bottom: 56px">
+        <div class="section-label" data-reveal>Features</div>
+        <h2 class="section-title" data-reveal data-delay="1">
+          Everything you need
+        </h2>
+      </div>
+      <div class="feat-grid">
+        <div class="feat-card" data-reveal data-delay="1">
+          <div class="feat-icon">⚡</div>
+          <div class="feat-name">Lightning Fast</div>
+          <div class="feat-desc">
+            Built with performance in mind. Zero bloat, pure CSS animations.
+          </div>
+        </div>
+        <div class="feat-card" data-reveal data-delay="2">
+          <div class="feat-icon">🎯</div>
+          <div class="feat-name">Precise Control</div>
+          <div class="feat-desc">
+            Fine-tune every timing, delay, and easing to match your brand.
+          </div>
+        </div>
+        <div class="feat-card" data-reveal data-delay="3">
+          <div class="feat-icon">♿</div>
+          <div class="feat-name">Accessible</div>
+          <div class="feat-desc">
+            Respects prefers-reduced-motion for users who prefer less movement.
+          </div>
+        </div>
+        <div class="feat-card" data-reveal data-delay="4">
+          <div class="feat-icon">📱</div>
+          <div class="feat-name">Responsive</div>
+          <div class="feat-desc">
+            Works beautifully on all screen sizes and devices.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="counters-section">
+      <div class="counters-inner">
+        <div data-reveal>
+          <div class="counter-val" data-target="98">0</div>
+          <div class="counter-label">Client satisfaction</div>
+        </div>
+        <div data-reveal data-delay="1">
+          <div class="counter-val" data-target="240">0</div>
+          <div class="counter-label">Projects delivered</div>
+        </div>
+        <div data-reveal data-delay="2">
+          <div class="counter-val" data-target="5">0</div>
+          <div class="counter-label">Years experience</div>
+        </div>
+        <div data-reveal data-delay="3">
+          <div class="counter-val" data-target="12">0</div>
+          <div class="counter-label">Awards won</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="cta-section">
+      <h2 class="cta-title" data-reveal>Ready to get<br />started?</h2>
+      <a href="#" class="cta-btn" data-reveal data-delay="1">
+        Let's work together →
+      </a>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
